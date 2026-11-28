@@ -1,7 +1,10 @@
-import { GetMetada } from '@/lib/page-metadata';
+import type { Metadata } from 'next';
 import AppsClient from './apps-client';
 
-export const metadata = GetMetada('mobileApps');
+export const metadata: Metadata = {
+  title: 'Mobile Apps',
+  description: 'Explore Ufuk Güzel’s mobile projects.',
+};
 
 export default function MobileAppsPage() {
   return <AppsClient />;
