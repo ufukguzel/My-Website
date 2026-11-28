@@ -215,7 +215,6 @@ export default function AppsClient() {
         </span>
         <h1 className="text-3xl font-bold tracking-tight">{t.title}</h1>
         <p className="max-w-2xl leading-relaxed text-muted-foreground">{t.description}</p>
-        <p className="text-sm text-muted-foreground">{language === 'tr' ? 'Çevrimiçi teklif alımı geçici olarak kapalı.' : 'Online offers are temporarily disabled.'}</p>
       </div>
 
       <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
