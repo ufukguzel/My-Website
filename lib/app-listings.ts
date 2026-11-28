@@ -1,36 +1,41 @@
 import type { AppListing } from '@/types/app-listing';
 
-// Only verified App Store destinations are set on portfolio cards.
 export const AppListings: AppListing[] = [
   {
-    id: 'sleepy-fairytales',
-    name: 'Cloudin (formerly Sleepy Fairytales)',
-    initials: 'CL',
-    image: '/images/sleepy-fairytales.png',
-    tagline: {
-      en: 'AI-generated bedtime stories for kids',
-      tr: 'Çocuklar için yapay zekâ destekli uyku masalları',
-    },
+    id: 'cal-crew',
+    name: 'AI Kalori Hesaplama: Cal Crew',
+    initials: 'CC',
+    tagline: { en: 'AI calorie tracking', tr: 'Yapay zekâ ile kalori takibi' },
     description: {
-      en: 'Personalized bedtime stories generated with AI, with soothing narration and a kid-friendly interface.',
-      tr: 'Yapay zekâ ile kişiselleştirilmiş uyku masalları; sakinleştirici seslendirme ve çocuk dostu arayüz.',
+      en: 'Track your meals and estimate calories with AI.',
+      tr: 'Öğünlerini kaydet ve yapay zekâ ile kalori tahmini yap.',
     },
-    appStoreUrl: 'https://apps.apple.com/tr/app/cloudin/id6747094017',
-    tags: ['iOS', 'AI', 'Kids'],
+    appStoreUrl: 'https://apps.apple.com/tr/app/ai-kalori-hesaplama-cal-crew/id6780953611?l=tr',
+    tags: ['iOS', 'AI', 'Nutrition'],
   },
   {
-    id: 'handoff',
-    name: 'HandOff',
-    initials: 'HO',
-    tagline: {
-      en: 'Seamless task handoff between your devices',
-      tr: 'Cihazların arasında kesintisiz görev aktarımı',
-    },
+    id: 'verge',
+    name: 'Uygulama Engelleme: Verge',
+    initials: 'V',
+    tagline: { en: 'App blocking for focus', tr: 'Odaklanmak için uygulama engelleme' },
     description: {
-      en: 'Start a task on one device and continue on another. Clipboard, links, and files sync instantly across your ecosystem.',
-      tr: 'Bir cihazda başladığın işe diğerinde devam et. Pano, bağlantılar ve dosyalar ekosistemin genelinde anında senkronize olur.',
+      en: 'Block distracting apps when you want to focus.',
+      tr: 'Odaklanmak istediğinde dikkatini dağıtan uygulamaları engelle.',
     },
-    tags: ['iOS', 'Productivity', 'Sync'],
+    appStoreUrl: 'https://apps.apple.com/tr/app/uygulama-engelleme-verge/id6759074141?l=tr',
+    tags: ['iOS', 'Productivity'],
+  },
+  {
+    id: 'stampper',
+    name: 'Fotoğraf Pulu: Stampper',
+    initials: 'S',
+    tagline: { en: 'Photos as stamps', tr: 'Fotoğraflarını pula dönüştür' },
+    description: {
+      en: 'Turn your photos into postage stamp designs.',
+      tr: 'Fotoğraflarını posta pulu tasarımlarına dönüştür.',
+    },
+    appStoreUrl: 'https://apps.apple.com/tr/app/foto%C4%9Fraf-pulu-stampper/id6761336236?l=tr',
+    tags: ['iOS', 'Photography'],
   },
 ];
 
